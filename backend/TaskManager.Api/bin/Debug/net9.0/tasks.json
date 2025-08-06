@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Complete project documentation",
+    "description": "Write comprehensive documentation for the TaskManager project",
+    "priority": "High",
+    "dueDate": "2024-12-31T00:00:00",
+    "isCompleted": false,
+    "createdAt": "2024-12-20T10:00:00Z"
+  },
+  {
+    "id": 2,
+    "title": "Review code changes",
+    "description": "Review pull requests and provide feedback",
+    "priority": "Medium",
+    "dueDate": "2024-12-25T00:00:00",
+    "isCompleted": false,
+    "createdAt": "2024-12-20T11:00:00Z"
+  },
+  {
+    "id": 3,
+    "title": "Update dependencies",
+    "description": "Update all npm and NuGet packages to latest versions",
+    "priority": "Low",
+    "dueDate": "2024-12-30T00:00:00",
+    "isCompleted": true,
+    "createdAt": "2024-12-20T09:00:00Z"
+  }
+]
